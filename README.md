@@ -5,8 +5,10 @@ Hi, I'm Genar. I enjoy creativity by building software.<br>
 Free software supporter, happy vim user and automation addict.
 
 - [Sunflare](https://sunflare.app): Website, client galleries and bookings for photographers, set up in minutes.
-- [Mythgrow](https://mythgrow.site): A virtual creature game with AI companions that hatch from eggs.
-- [OpenEnroth for PS Vita](https://github.com/gtrias/OpenEnroth/releases/tag/vita-v0.1): Native PS Vita port of OpenEnroth, so Might and Magic VII runs on the Vita.
 - [Age of Slop](https://ageofslop.app): Post-apocalyptic RTS in the browser, fully local, with every unit and building made procedurally.
+- [Mythgrow](https://mythgrow.site): A virtual creature game with AI companions that hatch from eggs.
+- [deplayer](https://deplayer.app): Local-first media player in the browser, across your files, Subsonic, WebTorrent and more.
+- [SlideTime](https://slidetime.app): Local-first markdown presentations, free and interactive.
+- [REFSTASH](https://refstash.app): A stash for UI references, to collect and organise design inspiration.
 
 **Everything else, and how to reach me: [genar.me](https://genar.me)**
