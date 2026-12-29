@@ -8,6 +8,7 @@ Free software supporter, happy vim user and automation addict.
 - [Vesta](https://getvesta.app/): Control plane for the local AI models on your own GPU machines, from one CLI and web page.
 - [Age of Slop](https://ageofslop.app): Post-apocalyptic RTS in the browser, fully local, with every unit and building made procedurally.
 - [Mythgrow](https://mythgrow.site): A virtual creature game with AI companions that hatch from eggs.
+- [Slop City](https://slop-city.gtrias.workers.dev): Top-down crime-driving game in a city drowned in slop. Steal cars, run jobs, lose the cops.
 - [deplayer](https://deplayer.app): Local-first media player in the browser, across your files, Subsonic, WebTorrent and more.
 - [SlideTime](https://slidetime.app): Local-first markdown presentations, free and interactive.
 - [REFSTASH](https://refstash.app): A stash for UI references, to collect and organise design inspiration.
